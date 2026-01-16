@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # config.yaml - Framework configuration
 
 browser:
@@ -19,3 +20,14 @@ paths:
 
 test_data:
   excel_file: data/test_users.xlsx
+=======
+browser:
+  name: chrome
+  headless: false
+
+urls:
+  amazon: "https://www.amazon.com"
+
+timeouts:
+  implicit_wait: 10
+>>>>>>> 912e99b1c828b5868728f562c0d0d87e3086a89d
