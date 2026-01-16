@@ -1,0 +1,9 @@
+2026-01-15 11:34:57,214 | INFO     | ✅ Practice form page loaded
+2026-01-15 11:34:57,305 | INFO     | Typed 'Minimal Test' → ('id', 'name')
+2026-01-15 11:34:57,392 | INFO     | Typed 'min@test.com' → ('id', 'email')
+2026-01-15 11:34:57,484 | INFO     | Typed '0000000000' → ('id', 'phone')
+2026-01-15 11:34:57,627 | INFO     | Typed 'Dubai' → ('id', 'textarea')
+2026-01-15 11:34:57,631 | INFO     | 📝 Filled: Minimal Test | min@test.com | 0000000000
+2026-01-15 11:34:57,719 | INFO     | Clicked → ('xpath', "//button[contains(text(), 'Submit')]")
+2026-01-15 11:34:57,720 | INFO     | 🚀 Submitted form
+2026-01-15 11:34:59,761 | INFO     | ✅ Form submission assumed successful (no validation site)

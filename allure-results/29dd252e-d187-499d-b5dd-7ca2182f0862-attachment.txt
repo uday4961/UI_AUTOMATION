@@ -1,0 +1,11 @@
+2026-01-15 12:13:33,535 | INFO     | ✅ Practice form page loaded
+2026-01-15 12:13:33,654 | INFO     | Typed 'John' → ('id', 'name')
+2026-01-15 12:13:33,738 | INFO     | Typed 'invalid' → ('id', 'email')
+2026-01-15 12:13:33,818 | INFO     | Typed '1234567890' → ('id', 'phone')
+2026-01-15 12:13:33,975 | INFO     | Typed 'Test Addr' → ('id', 'textarea')
+2026-01-15 12:13:33,975 | INFO     | 📝 Filled: John | invalid | 1234567890
+2026-01-15 12:13:34,075 | INFO     | Selected radio → ('id', 'male')
+2026-01-15 12:13:34,076 | INFO     | 👤 Selected gender: Male
+2026-01-15 12:13:34,178 | INFO     | Clicked → ('xpath', "//button[contains(text(), 'Submit')]")
+2026-01-15 12:13:34,180 | INFO     | 🚀 Submitted form
+2026-01-15 12:13:36,225 | INFO     | ✅ Form submission assumed successful (no validation site)

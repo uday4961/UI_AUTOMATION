@@ -1,0 +1,37 @@
+[32mINFO    [0m My_Automated_Framework.conftest:conftest.py:117 
+============================================================
+[32mINFO    [0m My_Automated_Framework.conftest:conftest.py:118 🧪 TEST STARTED : tests/practice_website/test_practice_website.py::TestPracticeForm::test_reset_clears_form
+[32mINFO    [0m My_Automated_Framework.conftest:conftest.py:119 ============================================================
+[32mINFO    [0m MyFramework:utility_tools.py:43 ✅ Practice form page loaded
+[32mINFO    [0m MyFramework:utility_tools.py:43 Typed 'Should Be Cleared' → ('id', 'name')
+[32mINFO    [0m MyFramework:utility_tools.py:43 Typed 'temp@temp.com' → ('id', 'email')
+[32mINFO    [0m MyFramework:utility_tools.py:43 Typed '1112223333' → ('id', 'phone')
+[32mINFO    [0m MyFramework:utility_tools.py:43 Typed 'Temp Address' → ('id', 'textarea')
+[32mINFO    [0m MyFramework:utility_tools.py:43 📝 Filled: Should Be Cleared | temp@temp.com | 1112223333
+[31m[1mERROR   [0m MyFramework:utility_tools.py:47 [TIMEOUT] element_to_be_clickable failed → ('xpath', "//button[contains(text(), 'Reset')]")
+[31m[1mERROR   [0m MyFramework:utility_tools.py:55 SCREENSHOT SAVED → C:\Users\user\PycharmProjects\Pytest_Framework\My_Automated_Framework\screenshots\timeout_('xpath', "//button[contains(t_20260115_121436_782.png
+[32mINFO    [0m MyFramework:utility_tools.py:43 Reset button not clickable: Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x961213
+	0x961254
+	0x74e6dd
+	0x7993a5
+	0x79977b
+	0x7e0382
+	0x7bb534
+	0x7ddb13
+	0x7bb2e6
+	0x78d321
+	0x78e1d4
+	0xbb5254
+	0xbb080b
+	0xbcd0ea
+	0x97b118
+	0x98311d
+	0x969518
+	0x9696d9
+	0x953a68
+	0x75775d49
+	0x77bed5db
+	0x77bed561

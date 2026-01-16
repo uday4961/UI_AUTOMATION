@@ -1,0 +1,15 @@
+[32mINFO    [0m My_Automated_Framework.conftest:conftest.py:117 
+============================================================
+[32mINFO    [0m My_Automated_Framework.conftest:conftest.py:118 🧪 TEST STARTED : tests/practice_website/test_practice_website.py::TestPracticeForm::test_invalid_data_still_submits[empty-email]
+[32mINFO    [0m My_Automated_Framework.conftest:conftest.py:119 ============================================================
+[32mINFO    [0m MyFramework:utility_tools.py:43 ✅ Practice form page loaded
+[32mINFO    [0m MyFramework:utility_tools.py:43 Typed 'John' → ('id', 'name')
+[32mINFO    [0m MyFramework:utility_tools.py:43 Typed '' → ('id', 'email')
+[32mINFO    [0m MyFramework:utility_tools.py:43 Typed '1234567890' → ('id', 'phone')
+[32mINFO    [0m MyFramework:utility_tools.py:43 Typed 'Test Addr' → ('id', 'textarea')
+[32mINFO    [0m MyFramework:utility_tools.py:43 📝 Filled: John |  | 1234567890
+[32mINFO    [0m MyFramework:utility_tools.py:43 Selected radio → ('id', 'male')
+[32mINFO    [0m MyFramework:utility_tools.py:43 👤 Selected gender: Male
+[32mINFO    [0m MyFramework:utility_tools.py:43 Clicked → ('xpath', "//button[contains(text(), 'Submit')]")
+[32mINFO    [0m MyFramework:utility_tools.py:43 🚀 Submitted form
+[32mINFO    [0m MyFramework:utility_tools.py:43 ✅ Form submission assumed successful (no validation site)

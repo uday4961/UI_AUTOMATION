@@ -1,0 +1,9 @@
+2026-01-15 12:14:17,885 | INFO     | ✅ Practice form page loaded
+2026-01-15 12:14:18,126 | INFO     | Typed '   John   Doe   ' → ('id', 'name')
+2026-01-15 12:14:18,304 | INFO     | Typed 'jenny@gmail.com' → ('id', 'email')
+2026-01-15 12:14:18,452 | INFO     | Typed '9876543210' → ('id', 'phone')
+2026-01-15 12:14:18,579 | INFO     | Typed 'Dubai' → ('id', 'textarea')
+2026-01-15 12:14:18,580 | INFO     | 📝 Filled:    John   Doe    | jenny@gmail.com | 9876543210
+2026-01-15 12:14:18,735 | INFO     | Clicked → ('xpath', "//button[contains(text(), 'Submit')]")
+2026-01-15 12:14:18,736 | INFO     | 🚀 Submitted form
+2026-01-15 12:14:20,774 | INFO     | Got value = '   John   Doe  ...' from ('id', 'name')

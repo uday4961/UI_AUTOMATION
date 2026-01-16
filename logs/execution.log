@@ -1,0 +1,496 @@
+2026-01-16 11:10:38 | INFO | WDM | ====== WebDriver manager ======
+2026-01-16 11:10:42 | INFO | WDM | Get LATEST chromedriver version for google-chrome
+2026-01-16 11:10:43 | INFO | WDM | Get LATEST chromedriver version for google-chrome
+2026-01-16 11:10:44 | INFO | WDM | Get LATEST chromedriver version for google-chrome
+2026-01-16 11:10:46 | INFO | WDM | WebDriver version 143.0.7499.192 selected
+2026-01-16 11:10:46 | INFO | WDM | Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/143.0.7499.192/win32/chromedriver-win32.zip
+2026-01-16 11:10:46 | INFO | WDM | About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/143.0.7499.192/win32/chromedriver-win32.zip
+2026-01-16 11:10:46 | INFO | WDM | Driver downloading response is 200
+2026-01-16 11:10:47 | INFO | WDM | Get LATEST chromedriver version for google-chrome
+2026-01-16 11:10:48 | INFO | WDM | Driver has been saved in cache [C:\Users\user\.wdm\drivers\chromedriver\win64\143.0.7499.192]
+2026-01-16 11:10:49 | INFO | My_Automated_Framework.conftest | 
+============================================================
+2026-01-16 11:10:49 | INFO | My_Automated_Framework.conftest | 🧪 TEST STARTED : tests/practice_website/test_practice_website.py::TestPracticeForm::test_complete_form_submission
+2026-01-16 11:10:49 | INFO | My_Automated_Framework.conftest | ============================================================
+2026-01-16 11:10:53 | INFO | MyFramework | ✅ Practice form page loaded
+2026-01-16 11:10:54 | INFO | MyFramework | Typed 'John Doe' → ('id', 'name')
+2026-01-16 11:10:54 | INFO | MyFramework | Typed 'john.doe@gmail.com' → ('id', 'email')
+2026-01-16 11:10:54 | INFO | MyFramework | Typed '9876543210' → ('id', 'phone')
+2026-01-16 11:10:54 | INFO | MyFramework | Typed 'Dubai Marina' → ('id', 'textarea')
+2026-01-16 11:10:54 | INFO | MyFramework | 📝 Filled: John Doe | john.doe@gmail.com | 9876543210
+2026-01-16 11:10:55 | INFO | MyFramework | Selected radio → ('id', 'male')
+2026-01-16 11:10:55 | INFO | MyFramework | 👤 Selected gender: Male
+2026-01-16 11:10:55 | INFO | MyFramework | Selected 'India' → ('id', 'country')
+2026-01-16 11:10:55 | INFO | MyFramework | 🌍 Selected country: India
+2026-01-16 11:10:55 | INFO | MyFramework | Clicked → ('xpath', "//button[contains(text(), 'Submit')]")
+2026-01-16 11:10:55 | INFO | MyFramework | 🚀 Submitted form
+2026-01-16 11:10:57 | INFO | MyFramework | ✅ Form submission assumed successful (no validation site)
+2026-01-16 11:10:57 | INFO | My_Automated_Framework.conftest | 
+========================= TEST RESULT =========================
+2026-01-16 11:10:57 | INFO | My_Automated_Framework.conftest | Test Name   : test_complete_form_submission
+2026-01-16 11:10:57 | INFO | My_Automated_Framework.conftest | Duration    : 8.16 seconds
+2026-01-16 11:10:57 | INFO | My_Automated_Framework.conftest | Status      : ✅ PASS
+2026-01-16 11:10:57 | INFO | My_Automated_Framework.conftest | =================================================================
+2026-01-16 11:10:57 | INFO | My_Automated_Framework.conftest | 
+------------------------------------------------------------
+2026-01-16 11:10:57 | INFO | My_Automated_Framework.conftest | ✅ TEST PASSED
+2026-01-16 11:10:57 | INFO | My_Automated_Framework.conftest | Test Case : tests/practice_website/test_practice_website.py::TestPracticeForm::test_complete_form_submission
+2026-01-16 11:10:57 | INFO | My_Automated_Framework.conftest | Duration  : 8.16 seconds
+2026-01-16 11:10:57 | INFO | My_Automated_Framework.conftest | ------------------------------------------------------------
+
+2026-01-16 11:10:57 | INFO | My_Automated_Framework.conftest | 
+============================================================
+2026-01-16 11:10:57 | INFO | My_Automated_Framework.conftest | 🧪 TEST STARTED : tests/practice_website/test_practice_website.py::TestPracticeForm::test_form_variations[male-india]
+2026-01-16 11:10:57 | INFO | My_Automated_Framework.conftest | ============================================================
+2026-01-16 11:11:00 | INFO | MyFramework | ✅ Practice form page loaded
+2026-01-16 11:11:00 | INFO | MyFramework | Typed 'Automation Tester' → ('id', 'name')
+2026-01-16 11:11:00 | INFO | MyFramework | Typed 'test@example.com' → ('id', 'email')
+2026-01-16 11:11:00 | INFO | MyFramework | Typed '1234567890' → ('id', 'phone')
+2026-01-16 11:11:00 | INFO | MyFramework | Typed 'Dubai' → ('id', 'textarea')
+2026-01-16 11:11:00 | INFO | MyFramework | 📝 Filled: Automation Tester | test@example.com | 1234567890
+2026-01-16 11:11:00 | INFO | MyFramework | Selected radio → ('id', 'male')
+2026-01-16 11:11:00 | INFO | MyFramework | 👤 Selected gender: Male
+2026-01-16 11:11:01 | INFO | MyFramework | Selected 'India' → ('id', 'country')
+2026-01-16 11:11:01 | INFO | MyFramework | 🌍 Selected country: India
+2026-01-16 11:11:01 | INFO | MyFramework | Clicked → ('xpath', "//button[contains(text(), 'Submit')]")
+2026-01-16 11:11:01 | INFO | MyFramework | 🚀 Submitted form
+2026-01-16 11:11:03 | INFO | MyFramework | ✅ Form submission assumed successful (no validation site)
+2026-01-16 11:11:03 | INFO | My_Automated_Framework.conftest | 
+========================= TEST RESULT =========================
+2026-01-16 11:11:03 | INFO | My_Automated_Framework.conftest | Test Name   : test_form_variations[male-india]
+2026-01-16 11:11:03 | INFO | My_Automated_Framework.conftest | Duration    : 5.29 seconds
+2026-01-16 11:11:03 | INFO | My_Automated_Framework.conftest | Status      : ✅ PASS
+2026-01-16 11:11:03 | INFO | My_Automated_Framework.conftest | =================================================================
+2026-01-16 11:11:03 | INFO | My_Automated_Framework.conftest | 
+------------------------------------------------------------
+2026-01-16 11:11:03 | INFO | My_Automated_Framework.conftest | ✅ TEST PASSED
+2026-01-16 11:11:03 | INFO | My_Automated_Framework.conftest | Test Case : tests/practice_website/test_practice_website.py::TestPracticeForm::test_form_variations[male-india]
+2026-01-16 11:11:03 | INFO | My_Automated_Framework.conftest | Duration  : 5.29 seconds
+2026-01-16 11:11:03 | INFO | My_Automated_Framework.conftest | ------------------------------------------------------------
+
+2026-01-16 11:11:03 | INFO | My_Automated_Framework.conftest | 
+============================================================
+2026-01-16 11:11:03 | INFO | My_Automated_Framework.conftest | 🧪 TEST STARTED : tests/practice_website/test_practice_website.py::TestPracticeForm::test_form_variations[female-canada]
+2026-01-16 11:11:03 | INFO | My_Automated_Framework.conftest | ============================================================
+2026-01-16 11:11:06 | INFO | MyFramework | ✅ Practice form page loaded
+2026-01-16 11:11:08 | INFO | MyFramework | Typed 'Automation Tester' → ('id', 'name')
+2026-01-16 11:11:08 | INFO | MyFramework | Typed 'test@example.com' → ('id', 'email')
+2026-01-16 11:11:09 | INFO | MyFramework | Typed '1234567890' → ('id', 'phone')
+2026-01-16 11:11:09 | INFO | MyFramework | Typed 'Dubai' → ('id', 'textarea')
+2026-01-16 11:11:09 | INFO | MyFramework | 📝 Filled: Automation Tester | test@example.com | 1234567890
+2026-01-16 11:11:09 | INFO | MyFramework | Selected radio → ('id', 'female')
+2026-01-16 11:11:09 | INFO | MyFramework | 👤 Selected gender: Female
+2026-01-16 11:11:09 | INFO | MyFramework | Selected 'Canada' → ('id', 'country')
+2026-01-16 11:11:09 | INFO | MyFramework | 🌍 Selected country: Canada
+2026-01-16 11:11:09 | INFO | MyFramework | Clicked → ('xpath', "//button[contains(text(), 'Submit')]")
+2026-01-16 11:11:09 | INFO | MyFramework | 🚀 Submitted form
+2026-01-16 11:11:11 | INFO | MyFramework | ✅ Form submission assumed successful (no validation site)
+2026-01-16 11:11:11 | INFO | My_Automated_Framework.conftest | 
+========================= TEST RESULT =========================
+2026-01-16 11:11:11 | INFO | My_Automated_Framework.conftest | Test Name   : test_form_variations[female-canada]
+2026-01-16 11:11:11 | INFO | My_Automated_Framework.conftest | Duration    : 8.32 seconds
+2026-01-16 11:11:11 | INFO | My_Automated_Framework.conftest | Status      : ✅ PASS
+2026-01-16 11:11:11 | INFO | My_Automated_Framework.conftest | =================================================================
+2026-01-16 11:11:11 | INFO | My_Automated_Framework.conftest | 
+------------------------------------------------------------
+2026-01-16 11:11:11 | INFO | My_Automated_Framework.conftest | ✅ TEST PASSED
+2026-01-16 11:11:11 | INFO | My_Automated_Framework.conftest | Test Case : tests/practice_website/test_practice_website.py::TestPracticeForm::test_form_variations[female-canada]
+2026-01-16 11:11:11 | INFO | My_Automated_Framework.conftest | Duration  : 8.32 seconds
+2026-01-16 11:11:11 | INFO | My_Automated_Framework.conftest | ------------------------------------------------------------
+
+2026-01-16 11:11:11 | INFO | My_Automated_Framework.conftest | 
+============================================================
+2026-01-16 11:11:11 | INFO | My_Automated_Framework.conftest | 🧪 TEST STARTED : tests/practice_website/test_practice_website.py::TestPracticeForm::test_form_variations[male-japan]
+2026-01-16 11:11:11 | INFO | My_Automated_Framework.conftest | ============================================================
+2026-01-16 11:11:16 | INFO | MyFramework | ✅ Practice form page loaded
+2026-01-16 11:11:16 | INFO | MyFramework | Typed 'Automation Tester' → ('id', 'name')
+2026-01-16 11:11:16 | INFO | MyFramework | Typed 'test@example.com' → ('id', 'email')
+2026-01-16 11:11:17 | INFO | MyFramework | Typed '1234567890' → ('id', 'phone')
+2026-01-16 11:11:17 | INFO | MyFramework | Typed 'Dubai' → ('id', 'textarea')
+2026-01-16 11:11:17 | INFO | MyFramework | 📝 Filled: Automation Tester | test@example.com | 1234567890
+2026-01-16 11:11:18 | INFO | MyFramework | Selected radio → ('id', 'male')
+2026-01-16 11:11:18 | INFO | MyFramework | 👤 Selected gender: Male
+2026-01-16 11:11:18 | INFO | MyFramework | Selected 'Japan' → ('id', 'country')
+2026-01-16 11:11:18 | INFO | MyFramework | 🌍 Selected country: Japan
+2026-01-16 11:11:19 | INFO | MyFramework | Clicked → ('xpath', "//button[contains(text(), 'Submit')]")
+2026-01-16 11:11:19 | INFO | MyFramework | 🚀 Submitted form
+2026-01-16 11:11:22 | INFO | MyFramework | ✅ Form submission assumed successful (no validation site)
+2026-01-16 11:11:22 | INFO | My_Automated_Framework.conftest | 
+========================= TEST RESULT =========================
+2026-01-16 11:11:22 | INFO | My_Automated_Framework.conftest | Test Name   : test_form_variations[male-japan]
+2026-01-16 11:11:22 | INFO | My_Automated_Framework.conftest | Duration    : 10.2 seconds
+2026-01-16 11:11:22 | INFO | My_Automated_Framework.conftest | Status      : ✅ PASS
+2026-01-16 11:11:22 | INFO | My_Automated_Framework.conftest | =================================================================
+2026-01-16 11:11:22 | INFO | My_Automated_Framework.conftest | 
+------------------------------------------------------------
+2026-01-16 11:11:22 | INFO | My_Automated_Framework.conftest | ✅ TEST PASSED
+2026-01-16 11:11:22 | INFO | My_Automated_Framework.conftest | Test Case : tests/practice_website/test_practice_website.py::TestPracticeForm::test_form_variations[male-japan]
+2026-01-16 11:11:22 | INFO | My_Automated_Framework.conftest | Duration  : 10.2 seconds
+2026-01-16 11:11:22 | INFO | My_Automated_Framework.conftest | ------------------------------------------------------------
+
+2026-01-16 11:11:23 | INFO | My_Automated_Framework.conftest | 
+============================================================
+2026-01-16 11:11:23 | INFO | My_Automated_Framework.conftest | 🧪 TEST STARTED : tests/practice_website/test_practice_website.py::TestPracticeForm::test_invalid_data_still_submits[valid-full]
+2026-01-16 11:11:23 | INFO | My_Automated_Framework.conftest | ============================================================
+2026-01-16 11:11:27 | INFO | MyFramework | ✅ Practice form page loaded
+2026-01-16 11:11:27 | INFO | MyFramework | Typed 'John' → ('id', 'name')
+2026-01-16 11:11:27 | INFO | MyFramework | Typed 'john@test.com' → ('id', 'email')
+2026-01-16 11:11:27 | INFO | MyFramework | Typed '1234567890' → ('id', 'phone')
+2026-01-16 11:11:28 | INFO | MyFramework | Typed 'Test Addr' → ('id', 'textarea')
+2026-01-16 11:11:28 | INFO | MyFramework | 📝 Filled: John | john@test.com | 1234567890
+2026-01-16 11:11:28 | INFO | MyFramework | Selected radio → ('id', 'male')
+2026-01-16 11:11:28 | INFO | MyFramework | 👤 Selected gender: Male
+2026-01-16 11:11:28 | INFO | MyFramework | Clicked → ('xpath', "//button[contains(text(), 'Submit')]")
+2026-01-16 11:11:28 | INFO | MyFramework | 🚀 Submitted form
+2026-01-16 11:11:30 | INFO | MyFramework | ✅ Form submission assumed successful (no validation site)
+2026-01-16 11:11:30 | INFO | My_Automated_Framework.conftest | 
+========================= TEST RESULT =========================
+2026-01-16 11:11:30 | INFO | My_Automated_Framework.conftest | Test Name   : test_invalid_data_still_submits[valid-full]
+2026-01-16 11:11:30 | INFO | My_Automated_Framework.conftest | Duration    : 7.46 seconds
+2026-01-16 11:11:30 | INFO | My_Automated_Framework.conftest | Status      : ✅ PASS
+2026-01-16 11:11:30 | INFO | My_Automated_Framework.conftest | =================================================================
+2026-01-16 11:11:30 | INFO | My_Automated_Framework.conftest | 
+------------------------------------------------------------
+2026-01-16 11:11:30 | INFO | My_Automated_Framework.conftest | ✅ TEST PASSED
+2026-01-16 11:11:30 | INFO | My_Automated_Framework.conftest | Test Case : tests/practice_website/test_practice_website.py::TestPracticeForm::test_invalid_data_still_submits[valid-full]
+2026-01-16 11:11:30 | INFO | My_Automated_Framework.conftest | Duration  : 7.46 seconds
+2026-01-16 11:11:30 | INFO | My_Automated_Framework.conftest | ------------------------------------------------------------
+
+2026-01-16 11:11:30 | INFO | My_Automated_Framework.conftest | 
+============================================================
+2026-01-16 11:11:30 | INFO | My_Automated_Framework.conftest | 🧪 TEST STARTED : tests/practice_website/test_practice_website.py::TestPracticeForm::test_invalid_data_still_submits[empty-name]
+2026-01-16 11:11:30 | INFO | My_Automated_Framework.conftest | ============================================================
+2026-01-16 11:11:33 | INFO | MyFramework | ✅ Practice form page loaded
+2026-01-16 11:11:33 | INFO | MyFramework | Typed '' → ('id', 'name')
+2026-01-16 11:11:33 | INFO | MyFramework | Typed 'john@test.com' → ('id', 'email')
+2026-01-16 11:11:34 | INFO | MyFramework | Typed '1234567890' → ('id', 'phone')
+2026-01-16 11:11:34 | INFO | MyFramework | Typed 'Test Addr' → ('id', 'textarea')
+2026-01-16 11:11:34 | INFO | MyFramework | 📝 Filled:  | john@test.com | 1234567890
+2026-01-16 11:11:34 | INFO | MyFramework | Selected radio → ('id', 'male')
+2026-01-16 11:11:34 | INFO | MyFramework | 👤 Selected gender: Male
+2026-01-16 11:11:35 | INFO | MyFramework | Clicked → ('xpath', "//button[contains(text(), 'Submit')]")
+2026-01-16 11:11:35 | INFO | MyFramework | 🚀 Submitted form
+2026-01-16 11:11:37 | INFO | MyFramework | ✅ Form submission assumed successful (no validation site)
+2026-01-16 11:11:37 | INFO | My_Automated_Framework.conftest | 
+========================= TEST RESULT =========================
+2026-01-16 11:11:37 | INFO | My_Automated_Framework.conftest | Test Name   : test_invalid_data_still_submits[empty-name]
+2026-01-16 11:11:37 | INFO | My_Automated_Framework.conftest | Duration    : 7.22 seconds
+2026-01-16 11:11:37 | INFO | My_Automated_Framework.conftest | Status      : ✅ PASS
+2026-01-16 11:11:37 | INFO | My_Automated_Framework.conftest | =================================================================
+2026-01-16 11:11:37 | INFO | My_Automated_Framework.conftest | 
+------------------------------------------------------------
+2026-01-16 11:11:38 | INFO | My_Automated_Framework.conftest | ✅ TEST PASSED
+2026-01-16 11:11:38 | INFO | My_Automated_Framework.conftest | Test Case : tests/practice_website/test_practice_website.py::TestPracticeForm::test_invalid_data_still_submits[empty-name]
+2026-01-16 11:11:38 | INFO | My_Automated_Framework.conftest | Duration  : 7.22 seconds
+2026-01-16 11:11:38 | INFO | My_Automated_Framework.conftest | ------------------------------------------------------------
+
+2026-01-16 11:11:38 | INFO | My_Automated_Framework.conftest | 
+============================================================
+2026-01-16 11:11:38 | INFO | My_Automated_Framework.conftest | 🧪 TEST STARTED : tests/practice_website/test_practice_website.py::TestPracticeForm::test_invalid_data_still_submits[empty-email]
+2026-01-16 11:11:38 | INFO | My_Automated_Framework.conftest | ============================================================
+2026-01-16 11:11:41 | INFO | MyFramework | ✅ Practice form page loaded
+2026-01-16 11:11:42 | INFO | MyFramework | Typed 'John' → ('id', 'name')
+2026-01-16 11:11:42 | INFO | MyFramework | Typed '' → ('id', 'email')
+2026-01-16 11:11:42 | INFO | MyFramework | Typed '1234567890' → ('id', 'phone')
+2026-01-16 11:11:42 | INFO | MyFramework | Typed 'Test Addr' → ('id', 'textarea')
+2026-01-16 11:11:42 | INFO | MyFramework | 📝 Filled: John |  | 1234567890
+2026-01-16 11:11:43 | INFO | MyFramework | Selected radio → ('id', 'male')
+2026-01-16 11:11:43 | INFO | MyFramework | 👤 Selected gender: Male
+2026-01-16 11:11:43 | INFO | MyFramework | Clicked → ('xpath', "//button[contains(text(), 'Submit')]")
+2026-01-16 11:11:43 | INFO | MyFramework | 🚀 Submitted form
+2026-01-16 11:11:45 | INFO | MyFramework | ✅ Form submission assumed successful (no validation site)
+2026-01-16 11:11:45 | INFO | My_Automated_Framework.conftest | 
+========================= TEST RESULT =========================
+2026-01-16 11:11:45 | INFO | My_Automated_Framework.conftest | Test Name   : test_invalid_data_still_submits[empty-email]
+2026-01-16 11:11:45 | INFO | My_Automated_Framework.conftest | Duration    : 6.6 seconds
+2026-01-16 11:11:45 | INFO | My_Automated_Framework.conftest | Status      : ✅ PASS
+2026-01-16 11:11:45 | INFO | My_Automated_Framework.conftest | =================================================================
+2026-01-16 11:11:45 | INFO | My_Automated_Framework.conftest | 
+------------------------------------------------------------
+2026-01-16 11:11:45 | INFO | My_Automated_Framework.conftest | ✅ TEST PASSED
+2026-01-16 11:11:45 | INFO | My_Automated_Framework.conftest | Test Case : tests/practice_website/test_practice_website.py::TestPracticeForm::test_invalid_data_still_submits[empty-email]
+2026-01-16 11:11:45 | INFO | My_Automated_Framework.conftest | Duration  : 6.6 seconds
+2026-01-16 11:11:45 | INFO | My_Automated_Framework.conftest | ------------------------------------------------------------
+
+2026-01-16 11:11:45 | INFO | My_Automated_Framework.conftest | 
+============================================================
+2026-01-16 11:11:45 | INFO | My_Automated_Framework.conftest | 🧪 TEST STARTED : tests/practice_website/test_practice_website.py::TestPracticeForm::test_invalid_data_still_submits[bad-email-format]
+2026-01-16 11:11:45 | INFO | My_Automated_Framework.conftest | ============================================================
+2026-01-16 11:11:47 | INFO | MyFramework | ✅ Practice form page loaded
+2026-01-16 11:11:47 | INFO | MyFramework | Typed 'John' → ('id', 'name')
+2026-01-16 11:11:47 | INFO | MyFramework | Typed 'invalid' → ('id', 'email')
+2026-01-16 11:11:47 | INFO | MyFramework | Typed '1234567890' → ('id', 'phone')
+2026-01-16 11:11:47 | INFO | MyFramework | Typed 'Test Addr' → ('id', 'textarea')
+2026-01-16 11:11:47 | INFO | MyFramework | 📝 Filled: John | invalid | 1234567890
+2026-01-16 11:11:48 | INFO | MyFramework | Selected radio → ('id', 'male')
+2026-01-16 11:11:48 | INFO | MyFramework | 👤 Selected gender: Male
+2026-01-16 11:11:48 | INFO | MyFramework | Clicked → ('xpath', "//button[contains(text(), 'Submit')]")
+2026-01-16 11:11:48 | INFO | MyFramework | 🚀 Submitted form
+2026-01-16 11:11:50 | INFO | MyFramework | ✅ Form submission assumed successful (no validation site)
+2026-01-16 11:11:50 | INFO | My_Automated_Framework.conftest | 
+========================= TEST RESULT =========================
+2026-01-16 11:11:50 | INFO | My_Automated_Framework.conftest | Test Name   : test_invalid_data_still_submits[bad-email-format]
+2026-01-16 11:11:50 | INFO | My_Automated_Framework.conftest | Duration    : 4.83 seconds
+2026-01-16 11:11:50 | INFO | My_Automated_Framework.conftest | Status      : ✅ PASS
+2026-01-16 11:11:50 | INFO | My_Automated_Framework.conftest | =================================================================
+2026-01-16 11:11:50 | INFO | My_Automated_Framework.conftest | 
+------------------------------------------------------------
+2026-01-16 11:11:50 | INFO | My_Automated_Framework.conftest | ✅ TEST PASSED
+2026-01-16 11:11:50 | INFO | My_Automated_Framework.conftest | Test Case : tests/practice_website/test_practice_website.py::TestPracticeForm::test_invalid_data_still_submits[bad-email-format]
+2026-01-16 11:11:50 | INFO | My_Automated_Framework.conftest | Duration  : 4.83 seconds
+2026-01-16 11:11:50 | INFO | My_Automated_Framework.conftest | ------------------------------------------------------------
+
+2026-01-16 11:11:50 | INFO | My_Automated_Framework.conftest | 
+============================================================
+2026-01-16 11:11:50 | INFO | My_Automated_Framework.conftest | 🧪 TEST STARTED : tests/practice_website/test_practice_website.py::TestPracticeForm::test_invalid_data_still_submits[very-long-name]
+2026-01-16 11:11:50 | INFO | My_Automated_Framework.conftest | ============================================================
+2026-01-16 11:11:52 | INFO | MyFramework | ✅ Practice form page loaded
+2026-01-16 11:11:52 | INFO | MyFramework | Typed 'JohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJo...' → ('id', 'name')
+2026-01-16 11:11:53 | INFO | MyFramework | Typed 'test@test.com' → ('id', 'email')
+2026-01-16 11:11:53 | INFO | MyFramework | Typed '123' → ('id', 'phone')
+2026-01-16 11:11:53 | INFO | MyFramework | Typed 'Test Addr' → ('id', 'textarea')
+2026-01-16 11:11:53 | INFO | MyFramework | 📝 Filled: JohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohn | test@test.com | 123
+2026-01-16 11:11:53 | INFO | MyFramework | Selected radio → ('id', 'male')
+2026-01-16 11:11:53 | INFO | MyFramework | 👤 Selected gender: Male
+2026-01-16 11:11:53 | INFO | MyFramework | Clicked → ('xpath', "//button[contains(text(), 'Submit')]")
+2026-01-16 11:11:53 | INFO | MyFramework | 🚀 Submitted form
+2026-01-16 11:11:55 | INFO | MyFramework | ✅ Form submission assumed successful (no validation site)
+2026-01-16 11:11:55 | INFO | My_Automated_Framework.conftest | 
+========================= TEST RESULT =========================
+2026-01-16 11:11:55 | INFO | My_Automated_Framework.conftest | Test Name   : test_invalid_data_still_submits[very-long-name]
+2026-01-16 11:11:55 | INFO | My_Automated_Framework.conftest | Duration    : 5.23 seconds
+2026-01-16 11:11:55 | INFO | My_Automated_Framework.conftest | Status      : ✅ PASS
+2026-01-16 11:11:55 | INFO | My_Automated_Framework.conftest | =================================================================
+2026-01-16 11:11:55 | INFO | My_Automated_Framework.conftest | 
+------------------------------------------------------------
+2026-01-16 11:11:55 | INFO | My_Automated_Framework.conftest | ✅ TEST PASSED
+2026-01-16 11:11:55 | INFO | My_Automated_Framework.conftest | Test Case : tests/practice_website/test_practice_website.py::TestPracticeForm::test_invalid_data_still_submits[very-long-name]
+2026-01-16 11:11:55 | INFO | My_Automated_Framework.conftest | Duration  : 5.23 seconds
+2026-01-16 11:11:55 | INFO | My_Automated_Framework.conftest | ------------------------------------------------------------
+
+2026-01-16 11:11:55 | INFO | My_Automated_Framework.conftest | 
+============================================================
+2026-01-16 11:11:55 | INFO | My_Automated_Framework.conftest | 🧪 TEST STARTED : tests/practice_website/test_practice_website.py::TestPracticeForm::test_submit_without_gender_country
+2026-01-16 11:11:55 | INFO | My_Automated_Framework.conftest | ============================================================
+2026-01-16 11:11:58 | INFO | MyFramework | ✅ Practice form page loaded
+2026-01-16 11:11:59 | INFO | MyFramework | Typed 'Minimal Test' → ('id', 'name')
+2026-01-16 11:11:59 | INFO | MyFramework | Typed 'min@test.com' → ('id', 'email')
+2026-01-16 11:11:59 | INFO | MyFramework | Typed '0000000000' → ('id', 'phone')
+2026-01-16 11:11:59 | INFO | MyFramework | Typed 'Dubai' → ('id', 'textarea')
+2026-01-16 11:11:59 | INFO | MyFramework | 📝 Filled: Minimal Test | min@test.com | 0000000000
+2026-01-16 11:11:59 | INFO | MyFramework | Clicked → ('xpath', "//button[contains(text(), 'Submit')]")
+2026-01-16 11:11:59 | INFO | MyFramework | 🚀 Submitted form
+2026-01-16 11:12:01 | INFO | MyFramework | ✅ Form submission assumed successful (no validation site)
+2026-01-16 11:12:01 | INFO | My_Automated_Framework.conftest | 
+========================= TEST RESULT =========================
+2026-01-16 11:12:01 | INFO | My_Automated_Framework.conftest | Test Name   : test_submit_without_gender_country
+2026-01-16 11:12:01 | INFO | My_Automated_Framework.conftest | Duration    : 5.92 seconds
+2026-01-16 11:12:01 | INFO | My_Automated_Framework.conftest | Status      : ✅ PASS
+2026-01-16 11:12:01 | INFO | My_Automated_Framework.conftest | =================================================================
+2026-01-16 11:12:01 | INFO | My_Automated_Framework.conftest | 
+------------------------------------------------------------
+2026-01-16 11:12:01 | INFO | My_Automated_Framework.conftest | ✅ TEST PASSED
+2026-01-16 11:12:01 | INFO | My_Automated_Framework.conftest | Test Case : tests/practice_website/test_practice_website.py::TestPracticeForm::test_submit_without_gender_country
+2026-01-16 11:12:01 | INFO | My_Automated_Framework.conftest | Duration  : 5.92 seconds
+2026-01-16 11:12:01 | INFO | My_Automated_Framework.conftest | ------------------------------------------------------------
+
+2026-01-16 11:12:01 | INFO | My_Automated_Framework.conftest | 
+============================================================
+2026-01-16 11:12:01 | INFO | My_Automated_Framework.conftest | 🧪 TEST STARTED : tests/practice_website/test_practice_website.py::TestPracticeForm::test_extreme_long_inputs[500-chars]
+2026-01-16 11:12:01 | INFO | My_Automated_Framework.conftest | ============================================================
+2026-01-16 11:12:05 | INFO | MyFramework | ✅ Practice form page loaded
+2026-01-16 11:12:05 | INFO | MyFramework | Typed 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA...' → ('id', 'name')
+2026-01-16 11:12:05 | INFO | MyFramework | Typed 'long500@test.com' → ('id', 'email')
+2026-01-16 11:12:05 | INFO | MyFramework | Typed '99999999999999999999999999999999999999999999999999' → ('id', 'phone')
+2026-01-16 11:12:06 | INFO | MyFramework | Typed 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA...' → ('id', 'textarea')
+2026-01-16 11:12:06 | INFO | MyFramework | Selected radio → ('id', 'male')
+2026-01-16 11:12:06 | INFO | MyFramework | 👤 Selected gender: Male
+2026-01-16 11:12:06 | INFO | MyFramework | Clicked → ('xpath', "//button[contains(text(), 'Submit')]")
+2026-01-16 11:12:06 | INFO | MyFramework | 🚀 Submitted form
+2026-01-16 11:12:10 | INFO | MyFramework | Got value = 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA...' from ('id', 'textarea')
+2026-01-16 11:12:10 | INFO | My_Automated_Framework.conftest | 
+========================= TEST RESULT =========================
+2026-01-16 11:12:10 | INFO | My_Automated_Framework.conftest | Test Name   : test_extreme_long_inputs[500-chars]
+2026-01-16 11:12:10 | INFO | My_Automated_Framework.conftest | Duration    : 8.75 seconds
+2026-01-16 11:12:10 | INFO | My_Automated_Framework.conftest | Status      : ✅ PASS
+2026-01-16 11:12:10 | INFO | My_Automated_Framework.conftest | =================================================================
+2026-01-16 11:12:10 | INFO | My_Automated_Framework.conftest | 
+------------------------------------------------------------
+2026-01-16 11:12:10 | INFO | My_Automated_Framework.conftest | ✅ TEST PASSED
+2026-01-16 11:12:10 | INFO | My_Automated_Framework.conftest | Test Case : tests/practice_website/test_practice_website.py::TestPracticeForm::test_extreme_long_inputs[500-chars]
+2026-01-16 11:12:10 | INFO | My_Automated_Framework.conftest | Duration  : 8.75 seconds
+2026-01-16 11:12:10 | INFO | My_Automated_Framework.conftest | ------------------------------------------------------------
+
+2026-01-16 11:12:10 | INFO | My_Automated_Framework.conftest | 
+============================================================
+2026-01-16 11:12:10 | INFO | My_Automated_Framework.conftest | 🧪 TEST STARTED : tests/practice_website/test_practice_website.py::TestPracticeForm::test_extreme_long_inputs[2000-chars]
+2026-01-16 11:12:10 | INFO | My_Automated_Framework.conftest | ============================================================
+2026-01-16 11:12:14 | INFO | MyFramework | ✅ Practice form page loaded
+2026-01-16 11:12:14 | INFO | MyFramework | Typed 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA...' → ('id', 'name')
+2026-01-16 11:12:14 | INFO | MyFramework | Typed 'long2000@test.com' → ('id', 'email')
+2026-01-16 11:12:14 | INFO | MyFramework | Typed '99999999999999999999999999999999999999999999999999' → ('id', 'phone')
+2026-01-16 11:12:17 | INFO | MyFramework | Typed 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA...' → ('id', 'textarea')
+2026-01-16 11:12:18 | INFO | MyFramework | Selected radio → ('id', 'male')
+2026-01-16 11:12:18 | INFO | MyFramework | 👤 Selected gender: Male
+2026-01-16 11:12:18 | INFO | MyFramework | Clicked → ('xpath', "//button[contains(text(), 'Submit')]")
+2026-01-16 11:12:18 | INFO | MyFramework | 🚀 Submitted form
+2026-01-16 11:12:22 | INFO | MyFramework | Got value = 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA...' from ('id', 'textarea')
+2026-01-16 11:12:22 | INFO | My_Automated_Framework.conftest | 
+========================= TEST RESULT =========================
+2026-01-16 11:12:22 | INFO | My_Automated_Framework.conftest | Test Name   : test_extreme_long_inputs[2000-chars]
+2026-01-16 11:12:22 | INFO | My_Automated_Framework.conftest | Duration    : 11.65 seconds
+2026-01-16 11:12:22 | INFO | My_Automated_Framework.conftest | Status      : ✅ PASS
+2026-01-16 11:12:22 | INFO | My_Automated_Framework.conftest | =================================================================
+2026-01-16 11:12:22 | INFO | My_Automated_Framework.conftest | 
+------------------------------------------------------------
+2026-01-16 11:12:22 | INFO | My_Automated_Framework.conftest | ✅ TEST PASSED
+2026-01-16 11:12:22 | INFO | My_Automated_Framework.conftest | Test Case : tests/practice_website/test_practice_website.py::TestPracticeForm::test_extreme_long_inputs[2000-chars]
+2026-01-16 11:12:22 | INFO | My_Automated_Framework.conftest | Duration  : 11.65 seconds
+2026-01-16 11:12:22 | INFO | My_Automated_Framework.conftest | ------------------------------------------------------------
+
+2026-01-16 11:12:22 | INFO | My_Automated_Framework.conftest | 
+============================================================
+2026-01-16 11:12:22 | INFO | My_Automated_Framework.conftest | 🧪 TEST STARTED : tests/practice_website/test_practice_website.py::TestPracticeForm::test_unicode_emojis_special_chars
+2026-01-16 11:12:22 | INFO | My_Automated_Framework.conftest | ============================================================
+2026-01-16 11:12:24 | INFO | MyFramework | ✅ Practice form page loaded
+2026-01-16 11:12:24 | INFO | MyFramework | Typed 'O'Connor-Müller Jr. test русский भारत' → ('id', 'name')
+2026-01-16 11:12:24 | INFO | MyFramework | Typed 'test@domain.co.jp' → ('id', 'email')
+2026-01-16 11:12:25 | INFO | MyFramework | Typed '+91-98765 43210' → ('id', 'phone')
+2026-01-16 11:12:25 | INFO | MyFramework | Typed 'straße 42, München भारत' → ('id', 'textarea')
+2026-01-16 11:12:25 | INFO | MyFramework | 📝 Filled: O'Connor-Müller Jr. test русский भारत | test@domain.co.jp | +91-98765 43210
+2026-01-16 11:12:25 | INFO | MyFramework | Selected radio → ('id', 'female')
+2026-01-16 11:12:25 | INFO | MyFramework | 👤 Selected gender: Female
+2026-01-16 11:12:25 | INFO | MyFramework | Clicked → ('xpath', "//button[contains(text(), 'Submit')]")
+2026-01-16 11:12:25 | INFO | MyFramework | 🚀 Submitted form
+2026-01-16 11:12:27 | INFO | MyFramework | ✅ Form submission assumed successful (no validation site)
+2026-01-16 11:12:27 | INFO | My_Automated_Framework.conftest | 
+========================= TEST RESULT =========================
+2026-01-16 11:12:27 | INFO | My_Automated_Framework.conftest | Test Name   : test_unicode_emojis_special_chars
+2026-01-16 11:12:27 | INFO | My_Automated_Framework.conftest | Duration    : 5.24 seconds
+2026-01-16 11:12:27 | INFO | My_Automated_Framework.conftest | Status      : ✅ PASS
+2026-01-16 11:12:27 | INFO | My_Automated_Framework.conftest | =================================================================
+2026-01-16 11:12:27 | INFO | My_Automated_Framework.conftest | 
+------------------------------------------------------------
+2026-01-16 11:12:27 | INFO | My_Automated_Framework.conftest | ✅ TEST PASSED
+2026-01-16 11:12:27 | INFO | My_Automated_Framework.conftest | Test Case : tests/practice_website/test_practice_website.py::TestPracticeForm::test_unicode_emojis_special_chars
+2026-01-16 11:12:27 | INFO | My_Automated_Framework.conftest | Duration  : 5.24 seconds
+2026-01-16 11:12:27 | INFO | My_Automated_Framework.conftest | ------------------------------------------------------------
+
+2026-01-16 11:12:27 | INFO | My_Automated_Framework.conftest | 
+============================================================
+2026-01-16 11:12:27 | INFO | My_Automated_Framework.conftest | 🧪 TEST STARTED : tests/practice_website/test_practice_website.py::TestPracticeForm::test_leading_trailing_spaces
+2026-01-16 11:12:27 | INFO | My_Automated_Framework.conftest | ============================================================
+2026-01-16 11:12:30 | INFO | MyFramework | ✅ Practice form page loaded
+2026-01-16 11:12:30 | INFO | MyFramework | Typed '   John   Doe   ' → ('id', 'name')
+2026-01-16 11:12:30 | INFO | MyFramework | Typed 'jenny@gmail.com' → ('id', 'email')
+2026-01-16 11:12:30 | INFO | MyFramework | Typed '9876543210' → ('id', 'phone')
+2026-01-16 11:12:30 | INFO | MyFramework | Typed 'Dubai' → ('id', 'textarea')
+2026-01-16 11:12:30 | INFO | MyFramework | 📝 Filled:    John   Doe    | jenny@gmail.com | 9876543210
+2026-01-16 11:12:30 | INFO | MyFramework | Clicked → ('xpath', "//button[contains(text(), 'Submit')]")
+2026-01-16 11:12:30 | INFO | MyFramework | 🚀 Submitted form
+2026-01-16 11:12:32 | INFO | MyFramework | Got value = '   John   Doe  ...' from ('id', 'name')
+2026-01-16 11:12:32 | INFO | My_Automated_Framework.conftest | 
+========================= TEST RESULT =========================
+2026-01-16 11:12:32 | INFO | My_Automated_Framework.conftest | Test Name   : test_leading_trailing_spaces
+2026-01-16 11:12:32 | INFO | My_Automated_Framework.conftest | Duration    : 5.12 seconds
+2026-01-16 11:12:32 | INFO | My_Automated_Framework.conftest | Status      : ✅ PASS
+2026-01-16 11:12:32 | INFO | My_Automated_Framework.conftest | =================================================================
+2026-01-16 11:12:32 | INFO | My_Automated_Framework.conftest | 
+------------------------------------------------------------
+2026-01-16 11:12:32 | INFO | My_Automated_Framework.conftest | ✅ TEST PASSED
+2026-01-16 11:12:32 | INFO | My_Automated_Framework.conftest | Test Case : tests/practice_website/test_practice_website.py::TestPracticeForm::test_leading_trailing_spaces
+2026-01-16 11:12:32 | INFO | My_Automated_Framework.conftest | Duration  : 5.12 seconds
+2026-01-16 11:12:32 | INFO | My_Automated_Framework.conftest | ------------------------------------------------------------
+
+2026-01-16 11:12:33 | INFO | My_Automated_Framework.conftest | 
+============================================================
+2026-01-16 11:12:33 | INFO | My_Automated_Framework.conftest | 🧪 TEST STARTED : tests/practice_website/test_practice_website.py::TestPracticeForm::test_reset_clears_form
+2026-01-16 11:12:33 | INFO | My_Automated_Framework.conftest | ============================================================
+2026-01-16 11:12:35 | INFO | MyFramework | ✅ Practice form page loaded
+2026-01-16 11:12:35 | INFO | MyFramework | Typed 'Should Be Cleared' → ('id', 'name')
+2026-01-16 11:12:35 | INFO | MyFramework | Typed 'temp@temp.com' → ('id', 'email')
+2026-01-16 11:12:35 | INFO | MyFramework | Typed '1112223333' → ('id', 'phone')
+2026-01-16 11:12:35 | INFO | MyFramework | Typed 'Temp Address' → ('id', 'textarea')
+2026-01-16 11:12:35 | INFO | MyFramework | 📝 Filled: Should Be Cleared | temp@temp.com | 1112223333
+2026-01-16 11:12:48 | ERROR | MyFramework | [TIMEOUT] element_to_be_clickable failed → ('xpath', "//button[contains(text(), 'Reset')]")
+2026-01-16 11:12:48 | ERROR | MyFramework | SCREENSHOT SAVED → C:\Users\user\PycharmProjects\Pytest_Framework\My_Automated_Framework\screenshots\timeout_('xpath', "//button[contains(t_20260116_111248_386.png
+2026-01-16 11:12:48 | INFO | MyFramework | Reset button not clickable: Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x961213
+	0x961254
+	0x74e6dd
+	0x7993a5
+	0x79977b
+	0x7e0382
+	0x7bb534
+	0x7ddb13
+	0x7bb2e6
+	0x78d321
+	0x78e1d4
+	0xbb5254
+	0xbb080b
+	0xbcd0ea
+	0x97b118
+	0x98311d
+	0x969518
+	0x9696d9
+	0x953a68
+	0x76075d49
+	0x77ccd5db
+	0x77ccd561
+
+2026-01-16 11:13:01 | INFO | My_Automated_Framework.conftest | 
+========================= TEST RESULT =========================
+2026-01-16 11:13:01 | INFO | My_Automated_Framework.conftest | Test Name   : test_reset_clears_form
+2026-01-16 11:13:01 | INFO | My_Automated_Framework.conftest | Duration    : 28.12 seconds
+2026-01-16 11:13:01 | ERROR | My_Automated_Framework.conftest | Status      : ❌ FAIL
+2026-01-16 11:13:01 | ERROR | My_Automated_Framework.conftest | tests\practice_website\test_practice_website.py:146: in test_reset_clears_form
+    assert page.is_element_clickable(RESET_BUTTON)
+E   assert False
+E    +  where False = is_element_clickable(('xpath', "//button[contains(text(), 'Reset')]"))
+E    +    where is_element_clickable = <Modules.practice_page.practice_main_page.PracticeMainPage object at 0x00000187BB654870>.is_element_clickable
+2026-01-16 11:13:01 | ERROR | My_Automated_Framework.conftest | 📸 SCREENSHOT SAVED → C:\Users\user\PycharmProjects\Pytest_Framework\My_Automated_Framework\screenshots\FAIL_test_reset_clears_form_20260116_111301_185.png
+2026-01-16 11:13:01 | INFO | My_Automated_Framework.conftest | =================================================================
+2026-01-16 11:13:01 | INFO | My_Automated_Framework.conftest | 
+------------------------------------------------------------
+2026-01-16 11:13:01 | INFO | My_Automated_Framework.conftest | ❌ TEST FAILED
+2026-01-16 11:13:01 | INFO | My_Automated_Framework.conftest | Test Case : tests/practice_website/test_practice_website.py::TestPracticeForm::test_reset_clears_form
+2026-01-16 11:13:01 | INFO | My_Automated_Framework.conftest | Duration  : 27.67 seconds
+2026-01-16 11:13:01 | ERROR | My_Automated_Framework.conftest | Failure Reason:
+2026-01-16 11:13:01 | ERROR | My_Automated_Framework.conftest | tests\practice_website\test_practice_website.py:146: in test_reset_clears_form
+    assert page.is_element_clickable(RESET_BUTTON)
+E   assert False
+E    +  where False = is_element_clickable(('xpath', "//button[contains(text(), 'Reset')]"))
+E    +    where is_element_clickable = <Modules.practice_page.practice_main_page.PracticeMainPage object at 0x00000187BB654870>.is_element_clickable
+2026-01-16 11:13:01 | INFO | My_Automated_Framework.conftest | ------------------------------------------------------------
+
+2026-01-16 11:13:01 | INFO | My_Automated_Framework.conftest | 
+============================================================
+2026-01-16 11:13:01 | INFO | My_Automated_Framework.conftest | 🧪 TEST STARTED : tests/practice_website/test_practice_website.py::TestPracticeForm::test_days_checkboxes
+2026-01-16 11:13:01 | INFO | My_Automated_Framework.conftest | ============================================================
+2026-01-16 11:13:03 | INFO | MyFramework | ✅ Practice form page loaded
+2026-01-16 11:13:03 | INFO | MyFramework | Checked checkbox → ('id', 'monday')
+2026-01-16 11:13:03 | INFO | MyFramework | Checked checkbox → ('id', 'friday')
+2026-01-16 11:13:04 | INFO | MyFramework | Typed 'Days Test' → ('id', 'name')
+2026-01-16 11:13:04 | INFO | MyFramework | Typed 'days@test.com' → ('id', 'email')
+2026-01-16 11:13:04 | INFO | MyFramework | Typed '123' → ('id', 'phone')
+2026-01-16 11:13:04 | INFO | MyFramework | Typed 'Dubai' → ('id', 'textarea')
+2026-01-16 11:13:04 | INFO | MyFramework | 📝 Filled: Days Test | days@test.com | 123
+2026-01-16 11:13:04 | INFO | MyFramework | Clicked → ('xpath', "//button[contains(text(), 'Submit')]")
+2026-01-16 11:13:04 | INFO | MyFramework | 🚀 Submitted form
+2026-01-16 11:13:06 | INFO | MyFramework | ✅ Form submission assumed successful (no validation site)
+2026-01-16 11:13:06 | INFO | My_Automated_Framework.conftest | 
+========================= TEST RESULT =========================
+2026-01-16 11:13:06 | INFO | My_Automated_Framework.conftest | Test Name   : test_days_checkboxes
+2026-01-16 11:13:06 | INFO | My_Automated_Framework.conftest | Duration    : 5.37 seconds
+2026-01-16 11:13:06 | INFO | My_Automated_Framework.conftest | Status      : ✅ PASS
+2026-01-16 11:13:06 | INFO | My_Automated_Framework.conftest | =================================================================
+2026-01-16 11:13:06 | INFO | My_Automated_Framework.conftest | 
+------------------------------------------------------------
+2026-01-16 11:13:06 | INFO | My_Automated_Framework.conftest | ✅ TEST PASSED
+2026-01-16 11:13:06 | INFO | My_Automated_Framework.conftest | Test Case : tests/practice_website/test_practice_website.py::TestPracticeForm::test_days_checkboxes
+2026-01-16 11:13:06 | INFO | My_Automated_Framework.conftest | Duration  : 5.37 seconds
+2026-01-16 11:13:06 | INFO | My_Automated_Framework.conftest | ------------------------------------------------------------
+
+2026-01-16 11:13:09 | INFO | My_Automated_Framework.conftest | 🧹 Browser closed for class: TestPracticeForm

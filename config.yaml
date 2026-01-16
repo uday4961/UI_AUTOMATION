@@ -1,0 +1,21 @@
+# config.yaml - Framework configuration
+
+browser:
+  name: chrome
+  headless: false
+  window_size: maximized
+
+urls:
+  practice_form: "https://testautomationpractice.blogspot.com/"
+
+timeouts:
+  implicit_wait: 0
+  explicit_wait: 20
+
+paths:
+  screenshots: screenshots
+  logs: logs
+  reports: reports
+
+test_data:
+  excel_file: data/test_users.xlsx

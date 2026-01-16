@@ -1,0 +1,13 @@
+[32mINFO    [0m My_Automated_Framework.conftest:conftest.py:117 
+============================================================
+[32mINFO    [0m My_Automated_Framework.conftest:conftest.py:118 🧪 TEST STARTED : tests/practice_website/test_practice_website.py::TestPracticeForm::test_leading_trailing_spaces
+[32mINFO    [0m My_Automated_Framework.conftest:conftest.py:119 ============================================================
+[32mINFO    [0m MyFramework:utility_tools.py:43 ✅ Practice form page loaded
+[32mINFO    [0m MyFramework:utility_tools.py:43 Typed '   John   Doe   ' → ('id', 'name')
+[32mINFO    [0m MyFramework:utility_tools.py:43 Typed 'jenny@gmail.com' → ('id', 'email')
+[32mINFO    [0m MyFramework:utility_tools.py:43 Typed '9876543210' → ('id', 'phone')
+[32mINFO    [0m MyFramework:utility_tools.py:43 Typed 'Dubai' → ('id', 'textarea')
+[32mINFO    [0m MyFramework:utility_tools.py:43 📝 Filled:    John   Doe    | jenny@gmail.com | 9876543210
+[32mINFO    [0m MyFramework:utility_tools.py:43 Clicked → ('xpath', "//button[contains(text(), 'Submit')]")
+[32mINFO    [0m MyFramework:utility_tools.py:43 🚀 Submitted form
+[32mINFO    [0m MyFramework:utility_tools.py:43 Got value = '   John   Doe  ...' from ('id', 'name')

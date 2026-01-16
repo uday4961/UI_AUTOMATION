@@ -1,0 +1,11 @@
+2026-01-15 11:35:22,960 | INFO     | ✅ Practice form page loaded
+2026-01-15 11:35:23,054 | INFO     | Typed 'O'Connor-Müller Jr. test русский भारत' → ('id', 'name')
+2026-01-15 11:35:23,132 | INFO     | Typed 'test@domain.co.jp' → ('id', 'email')
+2026-01-15 11:35:23,205 | INFO     | Typed '+91-98765 43210' → ('id', 'phone')
+2026-01-15 11:35:23,304 | INFO     | Typed 'straße 42, München भारत' → ('id', 'textarea')
+2026-01-15 11:35:23,309 | INFO     | 📝 Filled: O'Connor-Müller Jr. test русский भारत | test@domain.co.jp | +91-98765 43210
+2026-01-15 11:35:23,479 | INFO     | Selected radio → ('id', 'female')
+2026-01-15 11:35:23,479 | INFO     | 👤 Selected gender: Female
+2026-01-15 11:35:23,563 | INFO     | Clicked → ('xpath', "//button[contains(text(), 'Submit')]")
+2026-01-15 11:35:23,564 | INFO     | 🚀 Submitted form
+2026-01-15 11:35:25,591 | INFO     | ✅ Form submission assumed successful (no validation site)

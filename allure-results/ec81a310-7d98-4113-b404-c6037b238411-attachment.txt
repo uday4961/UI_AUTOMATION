@@ -1,0 +1,15 @@
+[32mINFO    [0m My_Automated_Framework.conftest:conftest.py:117 
+============================================================
+[32mINFO    [0m My_Automated_Framework.conftest:conftest.py:118 🧪 TEST STARTED : tests/practice_website/test_practice_website.py::TestPracticeForm::test_unicode_emojis_special_chars
+[32mINFO    [0m My_Automated_Framework.conftest:conftest.py:119 ============================================================
+[32mINFO    [0m MyFramework:utility_tools.py:43 ✅ Practice form page loaded
+[32mINFO    [0m MyFramework:utility_tools.py:43 Typed 'O'Connor-Müller Jr. test русский भारत' → ('id', 'name')
+[32mINFO    [0m MyFramework:utility_tools.py:43 Typed 'test@domain.co.jp' → ('id', 'email')
+[32mINFO    [0m MyFramework:utility_tools.py:43 Typed '+91-98765 43210' → ('id', 'phone')
+[32mINFO    [0m MyFramework:utility_tools.py:43 Typed 'straße 42, München भारत' → ('id', 'textarea')
+[32mINFO    [0m MyFramework:utility_tools.py:43 📝 Filled: O'Connor-Müller Jr. test русский भारत | test@domain.co.jp | +91-98765 43210
+[32mINFO    [0m MyFramework:utility_tools.py:43 Selected radio → ('id', 'female')
+[32mINFO    [0m MyFramework:utility_tools.py:43 👤 Selected gender: Female
+[32mINFO    [0m MyFramework:utility_tools.py:43 Clicked → ('xpath', "//button[contains(text(), 'Submit')]")
+[32mINFO    [0m MyFramework:utility_tools.py:43 🚀 Submitted form
+[32mINFO    [0m MyFramework:utility_tools.py:43 ✅ Form submission assumed successful (no validation site)

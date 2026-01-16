@@ -1,0 +1,201 @@
+2026-01-15 11:22:43,672 | INFO     | ✅ Practice form page loaded
+2026-01-15 11:22:43,800 | INFO     | Typed 'John Doe' → ('id', 'name')
+2026-01-15 11:22:43,963 | INFO     | Typed 'john.doe@gmail.com' → ('id', 'email')
+2026-01-15 11:22:44,642 | INFO     | Typed '9876543210' → ('id', 'phone')
+2026-01-15 11:22:44,759 | INFO     | Typed 'Dubai Marina' → ('id', 'textarea')
+2026-01-15 11:22:44,760 | INFO     | 📝 Filled: John Doe | john.doe@gmail.com | 9876543210
+2026-01-15 11:22:44,916 | INFO     | Selected radio → ('id', 'male')
+2026-01-15 11:22:44,917 | INFO     | 👤 Selected gender: Male
+2026-01-15 11:22:45,088 | INFO     | Selected 'India' → ('id', 'country')
+2026-01-15 11:22:45,123 | INFO     | 🌍 Selected country: India
+2026-01-15 11:22:45,286 | INFO     | Clicked → ('xpath', "//button[contains(text(), 'Submit')]")
+2026-01-15 11:22:45,286 | INFO     | 🚀 Submitted form
+2026-01-15 11:22:47,338 | INFO     | ✅ Form submission assumed successful (no validation site)
+2026-01-15 11:22:49,590 | INFO     | ✅ Practice form page loaded
+2026-01-15 11:22:49,676 | INFO     | Typed 'Automation Tester' → ('id', 'name')
+2026-01-15 11:22:49,748 | INFO     | Typed 'test@example.com' → ('id', 'email')
+2026-01-15 11:22:49,828 | INFO     | Typed '1234567890' → ('id', 'phone')
+2026-01-15 11:22:49,889 | INFO     | Typed 'Dubai' → ('id', 'textarea')
+2026-01-15 11:22:49,889 | INFO     | 📝 Filled: Automation Tester | test@example.com | 1234567890
+2026-01-15 11:22:50,063 | INFO     | Selected radio → ('id', 'male')
+2026-01-15 11:22:50,065 | INFO     | 👤 Selected gender: Male
+2026-01-15 11:22:50,155 | INFO     | Selected 'India' → ('id', 'country')
+2026-01-15 11:22:50,161 | INFO     | 🌍 Selected country: India
+2026-01-15 11:22:50,240 | INFO     | Clicked → ('xpath', "//button[contains(text(), 'Submit')]")
+2026-01-15 11:22:50,240 | INFO     | 🚀 Submitted form
+2026-01-15 11:22:52,284 | INFO     | ✅ Form submission assumed successful (no validation site)
+2026-01-15 11:22:54,421 | INFO     | ✅ Practice form page loaded
+2026-01-15 11:22:54,519 | INFO     | Typed 'Automation Tester' → ('id', 'name')
+2026-01-15 11:22:54,591 | INFO     | Typed 'test@example.com' → ('id', 'email')
+2026-01-15 11:22:54,666 | INFO     | Typed '1234567890' → ('id', 'phone')
+2026-01-15 11:22:54,726 | INFO     | Typed 'Dubai' → ('id', 'textarea')
+2026-01-15 11:22:54,727 | INFO     | 📝 Filled: Automation Tester | test@example.com | 1234567890
+2026-01-15 11:22:54,866 | INFO     | Selected radio → ('id', 'female')
+2026-01-15 11:22:54,867 | INFO     | 👤 Selected gender: Female
+2026-01-15 11:22:54,952 | INFO     | Selected 'Canada' → ('id', 'country')
+2026-01-15 11:22:54,952 | INFO     | 🌍 Selected country: Canada
+2026-01-15 11:22:55,039 | INFO     | Clicked → ('xpath', "//button[contains(text(), 'Submit')]")
+2026-01-15 11:22:55,040 | INFO     | 🚀 Submitted form
+2026-01-15 11:22:57,058 | INFO     | ✅ Form submission assumed successful (no validation site)
+2026-01-15 11:23:00,096 | INFO     | ✅ Practice form page loaded
+2026-01-15 11:23:00,181 | INFO     | Typed 'Automation Tester' → ('id', 'name')
+2026-01-15 11:23:00,258 | INFO     | Typed 'test@example.com' → ('id', 'email')
+2026-01-15 11:23:00,332 | INFO     | Typed '1234567890' → ('id', 'phone')
+2026-01-15 11:23:00,451 | INFO     | Typed 'Dubai' → ('id', 'textarea')
+2026-01-15 11:23:00,452 | INFO     | 📝 Filled: Automation Tester | test@example.com | 1234567890
+2026-01-15 11:23:00,567 | INFO     | Selected radio → ('id', 'male')
+2026-01-15 11:23:00,568 | INFO     | 👤 Selected gender: Male
+2026-01-15 11:23:00,654 | INFO     | Selected 'Japan' → ('id', 'country')
+2026-01-15 11:23:00,654 | INFO     | 🌍 Selected country: Japan
+2026-01-15 11:23:00,748 | INFO     | Clicked → ('xpath', "//button[contains(text(), 'Submit')]")
+2026-01-15 11:23:00,749 | INFO     | 🚀 Submitted form
+2026-01-15 11:23:02,796 | INFO     | ✅ Form submission assumed successful (no validation site)
+2026-01-15 11:23:05,768 | INFO     | ✅ Practice form page loaded
+2026-01-15 11:23:05,855 | INFO     | Typed 'John' → ('id', 'name')
+2026-01-15 11:23:05,941 | INFO     | Typed 'john@test.com' → ('id', 'email')
+2026-01-15 11:23:06,020 | INFO     | Typed '1234567890' → ('id', 'phone')
+2026-01-15 11:23:06,088 | INFO     | Typed 'Test Addr' → ('id', 'textarea')
+2026-01-15 11:23:06,089 | INFO     | 📝 Filled: John | john@test.com | 1234567890
+2026-01-15 11:23:06,166 | INFO     | Selected radio → ('id', 'male')
+2026-01-15 11:23:06,167 | INFO     | 👤 Selected gender: Male
+2026-01-15 11:23:06,237 | INFO     | Clicked → ('xpath', "//button[contains(text(), 'Submit')]")
+2026-01-15 11:23:06,239 | INFO     | 🚀 Submitted form
+2026-01-15 11:23:08,291 | INFO     | ✅ Form submission assumed successful (no validation site)
+2026-01-15 11:23:11,380 | INFO     | ✅ Practice form page loaded
+2026-01-15 11:23:11,491 | INFO     | Typed '' → ('id', 'name')
+2026-01-15 11:23:11,643 | INFO     | Typed 'john@test.com' → ('id', 'email')
+2026-01-15 11:23:11,902 | INFO     | Typed '1234567890' → ('id', 'phone')
+2026-01-15 11:23:12,038 | INFO     | Typed 'Test Addr' → ('id', 'textarea')
+2026-01-15 11:23:12,039 | INFO     | 📝 Filled:  | john@test.com | 1234567890
+2026-01-15 11:23:12,165 | INFO     | Selected radio → ('id', 'male')
+2026-01-15 11:23:12,165 | INFO     | 👤 Selected gender: Male
+2026-01-15 11:23:12,258 | INFO     | Clicked → ('xpath', "//button[contains(text(), 'Submit')]")
+2026-01-15 11:23:12,258 | INFO     | 🚀 Submitted form
+2026-01-15 11:23:14,294 | INFO     | ✅ Form submission assumed successful (no validation site)
+2026-01-15 11:23:16,177 | INFO     | ✅ Practice form page loaded
+2026-01-15 11:23:16,267 | INFO     | Typed 'John' → ('id', 'name')
+2026-01-15 11:23:16,337 | INFO     | Typed '' → ('id', 'email')
+2026-01-15 11:23:16,422 | INFO     | Typed '1234567890' → ('id', 'phone')
+2026-01-15 11:23:16,495 | INFO     | Typed 'Test Addr' → ('id', 'textarea')
+2026-01-15 11:23:16,496 | INFO     | 📝 Filled: John |  | 1234567890
+2026-01-15 11:23:16,574 | INFO     | Selected radio → ('id', 'male')
+2026-01-15 11:23:16,575 | INFO     | 👤 Selected gender: Male
+2026-01-15 11:23:16,661 | INFO     | Clicked → ('xpath', "//button[contains(text(), 'Submit')]")
+2026-01-15 11:23:16,661 | INFO     | 🚀 Submitted form
+2026-01-15 11:23:18,687 | INFO     | ✅ Form submission assumed successful (no validation site)
+2026-01-15 11:23:20,758 | INFO     | ✅ Practice form page loaded
+2026-01-15 11:23:20,841 | INFO     | Typed 'John' → ('id', 'name')
+2026-01-15 11:23:20,913 | INFO     | Typed 'invalid' → ('id', 'email')
+2026-01-15 11:23:20,989 | INFO     | Typed '1234567890' → ('id', 'phone')
+2026-01-15 11:23:21,060 | INFO     | Typed 'Test Addr' → ('id', 'textarea')
+2026-01-15 11:23:21,060 | INFO     | 📝 Filled: John | invalid | 1234567890
+2026-01-15 11:23:21,215 | INFO     | Selected radio → ('id', 'male')
+2026-01-15 11:23:21,216 | INFO     | 👤 Selected gender: Male
+2026-01-15 11:23:21,288 | INFO     | Clicked → ('xpath', "//button[contains(text(), 'Submit')]")
+2026-01-15 11:23:21,289 | INFO     | 🚀 Submitted form
+2026-01-15 11:23:23,332 | INFO     | ✅ Form submission assumed successful (no validation site)
+2026-01-15 11:23:25,435 | INFO     | ✅ Practice form page loaded
+2026-01-15 11:23:25,607 | INFO     | Typed 'JohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJo...' → ('id', 'name')
+2026-01-15 11:23:25,693 | INFO     | Typed 'test@test.com' → ('id', 'email')
+2026-01-15 11:23:25,755 | INFO     | Typed '123' → ('id', 'phone')
+2026-01-15 11:23:25,817 | INFO     | Typed 'Test Addr' → ('id', 'textarea')
+2026-01-15 11:23:25,818 | INFO     | 📝 Filled: JohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohnJohn | test@test.com | 123
+2026-01-15 11:23:25,908 | INFO     | Selected radio → ('id', 'male')
+2026-01-15 11:23:25,908 | INFO     | 👤 Selected gender: Male
+2026-01-15 11:23:25,990 | INFO     | Clicked → ('xpath', "//button[contains(text(), 'Submit')]")
+2026-01-15 11:23:25,990 | INFO     | 🚀 Submitted form
+2026-01-15 11:23:28,037 | INFO     | ✅ Form submission assumed successful (no validation site)
+2026-01-15 11:23:30,138 | INFO     | ✅ Practice form page loaded
+2026-01-15 11:23:30,227 | INFO     | Typed 'Minimal Test' → ('id', 'name')
+2026-01-15 11:23:30,299 | INFO     | Typed 'min@test.com' → ('id', 'email')
+2026-01-15 11:23:30,368 | INFO     | Typed '0000000000' → ('id', 'phone')
+2026-01-15 11:23:30,507 | INFO     | Typed 'Dubai' → ('id', 'textarea')
+2026-01-15 11:23:30,507 | INFO     | 📝 Filled: Minimal Test | min@test.com | 0000000000
+2026-01-15 11:23:30,630 | INFO     | Clicked → ('xpath', "//button[contains(text(), 'Submit')]")
+2026-01-15 11:23:30,631 | INFO     | 🚀 Submitted form
+2026-01-15 11:23:32,676 | INFO     | ✅ Form submission assumed successful (no validation site)
+2026-01-15 11:23:34,772 | INFO     | ✅ Practice form page loaded
+2026-01-15 11:23:34,913 | INFO     | Typed 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA...' → ('id', 'name')
+2026-01-15 11:23:34,986 | INFO     | Typed 'long500@test.com' → ('id', 'email')
+2026-01-15 11:23:35,075 | INFO     | Typed '99999999999999999999999999999999999999999999999999' → ('id', 'phone')
+2026-01-15 11:23:35,657 | INFO     | Typed 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA...' → ('id', 'textarea')
+2026-01-15 11:23:35,733 | INFO     | Selected radio → ('id', 'male')
+2026-01-15 11:23:35,734 | INFO     | 👤 Selected gender: Male
+2026-01-15 11:23:35,814 | INFO     | Clicked → ('xpath', "//button[contains(text(), 'Submit')]")
+2026-01-15 11:23:35,814 | INFO     | 🚀 Submitted form
+2026-01-15 11:23:39,847 | INFO     | Got value = 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA...' from ('id', 'textarea')
+2026-01-15 11:23:42,009 | INFO     | ✅ Practice form page loaded
+2026-01-15 11:23:42,145 | INFO     | Typed 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA...' → ('id', 'name')
+2026-01-15 11:23:42,214 | INFO     | Typed 'long2000@test.com' → ('id', 'email')
+2026-01-15 11:23:42,297 | INFO     | Typed '99999999999999999999999999999999999999999999999999' → ('id', 'phone')
+2026-01-15 11:23:44,588 | INFO     | Typed 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA...' → ('id', 'textarea')
+2026-01-15 11:23:44,667 | INFO     | Selected radio → ('id', 'male')
+2026-01-15 11:23:44,668 | INFO     | 👤 Selected gender: Male
+2026-01-15 11:23:44,754 | INFO     | Clicked → ('xpath', "//button[contains(text(), 'Submit')]")
+2026-01-15 11:23:44,755 | INFO     | 🚀 Submitted form
+2026-01-15 11:23:48,788 | INFO     | Got value = 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA...' from ('id', 'textarea')
+2026-01-15 11:23:50,923 | INFO     | ✅ Practice form page loaded
+2026-01-15 11:23:51,026 | INFO     | Typed 'O'Connor-Müller Jr. test русский भारत' → ('id', 'name')
+2026-01-15 11:23:51,110 | INFO     | Typed 'test@domain.co.jp' → ('id', 'email')
+2026-01-15 11:23:51,187 | INFO     | Typed '+91-98765 43210' → ('id', 'phone')
+2026-01-15 11:23:51,285 | INFO     | Typed 'straße 42, München भारत' → ('id', 'textarea')
+2026-01-15 11:23:51,285 | INFO     | 📝 Filled: O'Connor-Müller Jr. test русский भारत | test@domain.co.jp | +91-98765 43210
+2026-01-15 11:23:51,360 | INFO     | Selected radio → ('id', 'female')
+2026-01-15 11:23:51,360 | INFO     | 👤 Selected gender: Female
+2026-01-15 11:23:51,435 | INFO     | Clicked → ('xpath', "//button[contains(text(), 'Submit')]")
+2026-01-15 11:23:51,436 | INFO     | 🚀 Submitted form
+2026-01-15 11:23:53,484 | INFO     | ✅ Form submission assumed successful (no validation site)
+2026-01-15 11:23:56,568 | INFO     | ✅ Practice form page loaded
+2026-01-15 11:23:56,653 | INFO     | Typed '   John   Doe   ' → ('id', 'name')
+2026-01-15 11:23:56,728 | INFO     | Typed 'jenny@gmail.com' → ('id', 'email')
+2026-01-15 11:23:56,806 | INFO     | Typed '9876543210' → ('id', 'phone')
+2026-01-15 11:23:56,865 | INFO     | Typed 'Dubai' → ('id', 'textarea')
+2026-01-15 11:23:56,865 | INFO     | 📝 Filled:    John   Doe    | jenny@gmail.com | 9876543210
+2026-01-15 11:23:57,040 | INFO     | Clicked → ('xpath', "//button[contains(text(), 'Submit')]")
+2026-01-15 11:23:57,040 | INFO     | 🚀 Submitted form
+2026-01-15 11:23:59,073 | INFO     | Got value = '   John   Doe  ...' from ('id', 'name')
+2026-01-15 11:24:01,498 | INFO     | ✅ Practice form page loaded
+2026-01-15 11:24:01,591 | INFO     | Typed 'Should Be Cleared' → ('id', 'name')
+2026-01-15 11:24:01,662 | INFO     | Typed 'temp@temp.com' → ('id', 'email')
+2026-01-15 11:24:01,734 | INFO     | Typed '1112223333' → ('id', 'phone')
+2026-01-15 11:24:01,803 | INFO     | Typed 'Temp Address' → ('id', 'textarea')
+2026-01-15 11:24:01,803 | INFO     | 📝 Filled: Should Be Cleared | temp@temp.com | 1112223333
+2026-01-15 11:24:14,274 | ERROR    | [TIMEOUT] element_to_be_clickable failed → ('xpath', "//button[contains(text(), 'Reset')]")
+2026-01-15 11:24:14,372 | ERROR    | SCREENSHOT SAVED → C:\Users\user\PycharmProjects\Pytest_Framework\My_Automated_Framework\screenshots\timeout_('xpath', "//button[contains(t_20260115_112414_275.png
+2026-01-15 11:24:14,373 | INFO     | Reset button not clickable: Message: 
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x1241213
+	0x1241254
+	0x102e6dd
+	0x10793a5
+	0x107977b
+	0x10c0382
+	0x109b534
+	0x10bdb13
+	0x109b2e6
+	0x106d321
+	0x106e1d4
+	0x1495254
+	0x149080b
+	0x14ad0ea
+	0x125b118
+	0x126311d
+	0x1249518
+	0x12496d9
+	0x1233a68
+	0x75775d49
+	0x77bed5db
+	0x77bed561
+
+2026-01-15 11:24:29,038 | INFO     | ✅ Practice form page loaded
+2026-01-15 11:24:29,126 | INFO     | Checked checkbox → ('id', 'monday')
+2026-01-15 11:24:29,218 | INFO     | Checked checkbox → ('id', 'friday')
+2026-01-15 11:24:29,310 | INFO     | Typed 'Days Test' → ('id', 'name')
+2026-01-15 11:24:29,459 | INFO     | Typed 'days@test.com' → ('id', 'email')
+2026-01-15 11:24:29,527 | INFO     | Typed '123' → ('id', 'phone')
+2026-01-15 11:24:29,591 | INFO     | Typed 'Dubai' → ('id', 'textarea')
+2026-01-15 11:24:29,591 | INFO     | 📝 Filled: Days Test | days@test.com | 123
+2026-01-15 11:24:29,694 | INFO     | Clicked → ('xpath', "//button[contains(text(), 'Submit')]")
+2026-01-15 11:24:29,695 | INFO     | 🚀 Submitted form
+2026-01-15 11:24:31,736 | INFO     | ✅ Form submission assumed successful (no validation site)

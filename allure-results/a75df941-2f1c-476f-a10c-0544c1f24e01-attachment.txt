@@ -1,0 +1,13 @@
+2026-01-15 11:34:16,039 | INFO     | ✅ Practice form page loaded
+2026-01-15 11:34:16,125 | INFO     | Typed 'Automation Tester' → ('id', 'name')
+2026-01-15 11:34:16,197 | INFO     | Typed 'test@example.com' → ('id', 'email')
+2026-01-15 11:34:16,270 | INFO     | Typed '1234567890' → ('id', 'phone')
+2026-01-15 11:34:16,396 | INFO     | Typed 'Dubai' → ('id', 'textarea')
+2026-01-15 11:34:16,396 | INFO     | 📝 Filled: Automation Tester | test@example.com | 1234567890
+2026-01-15 11:34:16,483 | INFO     | Selected radio → ('id', 'female')
+2026-01-15 11:34:16,483 | INFO     | 👤 Selected gender: Female
+2026-01-15 11:34:16,573 | INFO     | Selected 'Canada' → ('id', 'country')
+2026-01-15 11:34:16,573 | INFO     | 🌍 Selected country: Canada
+2026-01-15 11:34:16,660 | INFO     | Clicked → ('xpath', "//button[contains(text(), 'Submit')]")
+2026-01-15 11:34:16,660 | INFO     | 🚀 Submitted form
+2026-01-15 11:34:18,705 | INFO     | ✅ Form submission assumed successful (no validation site)

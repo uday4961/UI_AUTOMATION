@@ -1,0 +1,16 @@
+[32mINFO    [0m My_Automated_Framework.conftest:conftest.py:117 
+============================================================
+[32mINFO    [0m My_Automated_Framework.conftest:conftest.py:118 🧪 TEST STARTED : tests/practice_website/test_practice_website.py::TestPracticeForm::test_days_checkboxes
+[32mINFO    [0m My_Automated_Framework.conftest:conftest.py:119 ============================================================
+[32mINFO    [0m MyFramework:utility_tools.py:43 ✅ Practice form page loaded
+[32mINFO    [0m MyFramework:utility_tools.py:43 Checked checkbox → ('id', 'monday')
+[32mINFO    [0m MyFramework:utility_tools.py:43 Checked checkbox → ('id', 'friday')
+[32mINFO    [0m MyFramework:utility_tools.py:43 Typed 'Days Test' → ('id', 'name')
+[32mINFO    [0m MyFramework:utility_tools.py:43 Typed 'days@test.com' → ('id', 'email')
+[32mINFO    [0m MyFramework:utility_tools.py:43 Typed '123' → ('id', 'phone')
+[32mINFO    [0m MyFramework:utility_tools.py:43 Typed 'Dubai' → ('id', 'textarea')
+[32mINFO    [0m MyFramework:utility_tools.py:43 📝 Filled: Days Test | days@test.com | 123
+[32mINFO    [0m MyFramework:utility_tools.py:43 Clicked → ('xpath', "//button[contains(text(), 'Submit')]")
+[32mINFO    [0m MyFramework:utility_tools.py:43 🚀 Submitted form
+[32mINFO    [0m MyFramework:utility_tools.py:43 ✅ Form submission assumed successful (no validation site)
+[32mINFO    [0m My_Automated_Framework.conftest:conftest.py:86 🧹 Browser closed for class: TestPracticeForm

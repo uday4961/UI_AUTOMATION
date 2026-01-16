@@ -1,0 +1,13 @@
+2026-01-15 11:34:04,231 | INFO     | ✅ Practice form page loaded
+2026-01-15 11:34:04,343 | INFO     | Typed 'John Doe' → ('id', 'name')
+2026-01-15 11:34:04,432 | INFO     | Typed 'john.doe@gmail.com' → ('id', 'email')
+2026-01-15 11:34:04,595 | INFO     | Typed '9876543210' → ('id', 'phone')
+2026-01-15 11:34:04,807 | INFO     | Typed 'Dubai Marina' → ('id', 'textarea')
+2026-01-15 11:34:04,807 | INFO     | 📝 Filled: John Doe | john.doe@gmail.com | 9876543210
+2026-01-15 11:34:04,938 | INFO     | Selected radio → ('id', 'male')
+2026-01-15 11:34:04,939 | INFO     | 👤 Selected gender: Male
+2026-01-15 11:34:05,066 | INFO     | Selected 'India' → ('id', 'country')
+2026-01-15 11:34:05,067 | INFO     | 🌍 Selected country: India
+2026-01-15 11:34:05,186 | INFO     | Clicked → ('xpath', "//button[contains(text(), 'Submit')]")
+2026-01-15 11:34:05,187 | INFO     | 🚀 Submitted form
+2026-01-15 11:34:07,221 | INFO     | ✅ Form submission assumed successful (no validation site)

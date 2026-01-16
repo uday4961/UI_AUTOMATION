@@ -1,0 +1,21 @@
+[32mINFO    [0m WDM:logger.py:11 ====== WebDriver manager ======
+[32mINFO    [0m WDM:logger.py:11 Get LATEST chromedriver version for google-chrome
+[32mINFO    [0m WDM:logger.py:11 Get LATEST chromedriver version for google-chrome
+[32mINFO    [0m WDM:logger.py:11 Driver [C:\Users\user\.wdm\drivers\chromedriver\win64\143.0.7499.192\chromedriver-win32/chromedriver.exe] found in cache
+[32mINFO    [0m My_Automated_Framework.conftest:conftest.py:117 
+============================================================
+[32mINFO    [0m My_Automated_Framework.conftest:conftest.py:118 🧪 TEST STARTED : tests/practice_website/test_practice_website.py::TestPracticeForm::test_complete_form_submission
+[32mINFO    [0m My_Automated_Framework.conftest:conftest.py:119 ============================================================
+[32mINFO    [0m MyFramework:utility_tools.py:43 ✅ Practice form page loaded
+[32mINFO    [0m MyFramework:utility_tools.py:43 Typed 'John Doe' → ('id', 'name')
+[32mINFO    [0m MyFramework:utility_tools.py:43 Typed 'john.doe@gmail.com' → ('id', 'email')
+[32mINFO    [0m MyFramework:utility_tools.py:43 Typed '9876543210' → ('id', 'phone')
+[32mINFO    [0m MyFramework:utility_tools.py:43 Typed 'Dubai Marina' → ('id', 'textarea')
+[32mINFO    [0m MyFramework:utility_tools.py:43 📝 Filled: John Doe | john.doe@gmail.com | 9876543210
+[32mINFO    [0m MyFramework:utility_tools.py:43 Selected radio → ('id', 'male')
+[32mINFO    [0m MyFramework:utility_tools.py:43 👤 Selected gender: Male
+[32mINFO    [0m MyFramework:utility_tools.py:43 Selected 'India' → ('id', 'country')
+[32mINFO    [0m MyFramework:utility_tools.py:43 🌍 Selected country: India
+[32mINFO    [0m MyFramework:utility_tools.py:43 Clicked → ('xpath', "//button[contains(text(), 'Submit')]")
+[32mINFO    [0m MyFramework:utility_tools.py:43 🚀 Submitted form
+[32mINFO    [0m MyFramework:utility_tools.py:43 ✅ Form submission assumed successful (no validation site)

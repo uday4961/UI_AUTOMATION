@@ -1,0 +1,11 @@
+2026-01-15 11:36:03,099 | INFO     | ✅ Practice form page loaded
+2026-01-15 11:36:03,197 | INFO     | Checked checkbox → ('id', 'monday')
+2026-01-15 11:36:03,279 | INFO     | Checked checkbox → ('id', 'friday')
+2026-01-15 11:36:03,363 | INFO     | Typed 'Days Test' → ('id', 'name')
+2026-01-15 11:36:03,441 | INFO     | Typed 'days@test.com' → ('id', 'email')
+2026-01-15 11:36:03,507 | INFO     | Typed '123' → ('id', 'phone')
+2026-01-15 11:36:03,579 | INFO     | Typed 'Dubai' → ('id', 'textarea')
+2026-01-15 11:36:03,579 | INFO     | 📝 Filled: Days Test | days@test.com | 123
+2026-01-15 11:36:03,659 | INFO     | Clicked → ('xpath', "//button[contains(text(), 'Submit')]")
+2026-01-15 11:36:03,660 | INFO     | 🚀 Submitted form
+2026-01-15 11:36:05,699 | INFO     | ✅ Form submission assumed successful (no validation site)

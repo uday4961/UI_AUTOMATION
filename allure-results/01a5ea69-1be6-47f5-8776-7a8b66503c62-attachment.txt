@@ -1,0 +1,14 @@
+[32mINFO    [0m My_Automated_Framework.conftest:conftest.py:117 
+============================================================
+[32mINFO    [0m My_Automated_Framework.conftest:conftest.py:118 🧪 TEST STARTED : tests/practice_website/test_practice_website.py::TestPracticeForm::test_extreme_long_inputs[500-chars]
+[32mINFO    [0m My_Automated_Framework.conftest:conftest.py:119 ============================================================
+[32mINFO    [0m MyFramework:utility_tools.py:43 ✅ Practice form page loaded
+[32mINFO    [0m MyFramework:utility_tools.py:43 Typed 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA...' → ('id', 'name')
+[32mINFO    [0m MyFramework:utility_tools.py:43 Typed 'long500@test.com' → ('id', 'email')
+[32mINFO    [0m MyFramework:utility_tools.py:43 Typed '99999999999999999999999999999999999999999999999999' → ('id', 'phone')
+[32mINFO    [0m MyFramework:utility_tools.py:43 Typed 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA...' → ('id', 'textarea')
+[32mINFO    [0m MyFramework:utility_tools.py:43 Selected radio → ('id', 'male')
+[32mINFO    [0m MyFramework:utility_tools.py:43 👤 Selected gender: Male
+[32mINFO    [0m MyFramework:utility_tools.py:43 Clicked → ('xpath', "//button[contains(text(), 'Submit')]")
+[32mINFO    [0m MyFramework:utility_tools.py:43 🚀 Submitted form
+[32mINFO    [0m MyFramework:utility_tools.py:43 Got value = 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA...' from ('id', 'textarea')

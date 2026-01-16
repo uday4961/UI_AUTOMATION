@@ -1,0 +1,10 @@
+2026-01-15 11:35:13,917 | INFO     | ✅ Practice form page loaded
+2026-01-15 11:35:14,060 | INFO     | Typed 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA...' → ('id', 'name')
+2026-01-15 11:35:14,131 | INFO     | Typed 'long2000@test.com' → ('id', 'email')
+2026-01-15 11:35:14,222 | INFO     | Typed '99999999999999999999999999999999999999999999999999' → ('id', 'phone')
+2026-01-15 11:35:16,601 | INFO     | Typed 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA...' → ('id', 'textarea')
+2026-01-15 11:35:16,676 | INFO     | Selected radio → ('id', 'male')
+2026-01-15 11:35:16,677 | INFO     | 👤 Selected gender: Male
+2026-01-15 11:35:16,773 | INFO     | Clicked → ('xpath', "//button[contains(text(), 'Submit')]")
+2026-01-15 11:35:16,774 | INFO     | 🚀 Submitted form
+2026-01-15 11:35:20,804 | INFO     | Got value = 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA...' from ('id', 'textarea')

@@ -1,0 +1,11 @@
+selenium==4.25.0
+webdriver-manager==4.0.2
+pytest==8.3.3
+pytest-html==4.1.1
+PyYAML==6.0.2
+openpyxl==3.1.5
+pandas==2.2.3
+
+
+pip install -r requirements.txt  -command to install all the requirements
+
