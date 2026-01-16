@@ -1,0 +1,12 @@
+{
+  "tests/practice_website/test_practice_website.py::TestPracticeForm::test_form_variations[male-India]": true,
+  "tests/practice_website/test_practice_website.py::TestPracticeForm::test_form_variations[female-Canada]": true,
+  "tests/practice_website/test_practice_website.py::TestPracticeForm::test_form_variations[male-Japan]": true,
+  "tests/practice_website/test_practice_website.py::TestPracticeForm::test_invalid_data_still_submits[valid-full-data]": true,
+  "tests/practice_website/test_practice_website.py::TestPracticeForm::test_invalid_data_still_submits[invalid-email]": true,
+  "tests/practice_website/test_practice_website.py::TestPracticeForm::test_invalid_data_still_submits[name-too-long]": true,
+  "tests/practice_website/test_practice_website.py::TestPracticeForm::test_extreme_long_inputs[500]": true,
+  "tests/practice_website/test_practice_website.py::TestPracticeForm::test_extreme_long_inputs[2000]": true,
+  "tests/practice_website/test_practice_website.py::TestPracticeForm::test_extreme_long_inputs[5000]": true,
+  "tests/practice_website/test_practice_website.py::TestPracticeForm::test_reset_clears_form": true
+}
